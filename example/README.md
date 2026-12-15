@@ -2,7 +2,7 @@
 
 We've built an application that demonstrates how LaunchDarkly's Vue SDK works.
 
-Below, you'll find the basic build procedure. For more comprehensive instructions, you can visit the [Vue reference guide](https://docs.launchdarkly.com/sdk/client-side/vue).
+Below, you'll find the basic build procedure. For more comprehensive instructions, you can visit the [Vue reference guide](https://launchdarkly.com/docs/sdk/client-side/vue?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=vue_client_sdk&utm_content=vue_client_sdk_readme).
 
 ## Build instructions
 

@@ -116,7 +116,7 @@ All notable changes to the LaunchDarkly Client-side SDK for Vue will be document
 ## [2.0.0] - 2023-06-30
 The latest version of this SDK supports LaunchDarkly's new custom contexts feature. Contexts are an evolution of a previously-existing concept, "users." For more information please read the [JavaScript SDK's latest release notes](https://github.com/launchdarkly/js-client-sdk/releases/tag/3.0.0).
 
-For detailed information about this version, please refer to the list below. For information on how to upgrade from the previous version, please read the [migration guide](https://docs.launchdarkly.com/sdk/client-side/vue/migration-1-to-2).
+For detailed information about this version, please refer to the list below. For information on how to upgrade from the previous version, please read the [migration guide](https://launchdarkly.com/docs/sdk/client-side/vue/migration-1-to-2?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=vue_client_sdk&utm_content=vue_client_sdk_changelog).
 
 ### Added:
 
